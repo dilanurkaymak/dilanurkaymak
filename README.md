@@ -1,23 +1,28 @@
-# Hi, I'm Dilanur
+![Dilanur Nigar Kaymak · Marmara University, CEIT · 42 Istanbul](assets/banner.png)
 
-CEIT Student | Marmara University 
+## Selected projects
 
-I am a software developer developing myself in system programming, cybersecurity,  and eager to learn new technologies.
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/kaahndemir/inscribi-director"><img src="assets/director.png" width="100%" alt="A scene from the live Inscribi Director demo"></a>
+<h3><a href="https://github.com/kaahndemir/inscribi-director">Inscribi Director</a></h3>
+<p><strong>3rd of 46 teams · Monad Blitz Istanbul</strong></p>
+<p>Viewers vote on Monad to steer a live AI video. I proposed the video concept and selected the memes and visuals.</p>
+</td>
+<td width="50%" valign="top">
+<a href="assets/laundry.png"><img src="assets/laundry.png" width="100%" alt="Student and staff views in the dorm laundry scheduler"></a>
+<h3>Dorm Laundry Scheduler</h3>
+<p><strong>2,285 bookings in under two months</strong></p>
+<p>I built a web app for students to book shared laundry machines and for staff to manage reservations and maintenance.</p>
+</td>
+</tr>
+</table>
 
----
+## Languages & tools
 
-## Projects
+<img src="assets/stack.png" width="510" alt="C, Python, JavaScript, HTML, CSS, OpenCV, Supabase, Git and Linux">
 
-### Systems and Low-Level Programming
-- **[Born2BeRoot](https://github.com/dilanurkaymak/Born2BeRoot)** – Hardened Linux server administration, SSH and LVM configuration.
-- **[so_long](https://github.com/dilanurkaymak/so_long)** – A 2D game project focused on graphics and event management, developed using miniLibX.
-- **[Pipex](https://github.com/dilanurkaymak/pipex)** – Unix pipe mechanisms and process management application.
+**Computer vision** · Image processing and object detection with Python, OpenCV and YOLO at T3 Foundation.
 
-### Algorithms and C Programming
-- **[Push_Swap](https://github.com/dilanurkaymak/push_swap)** – Optimization of sorting algorithms using stack-based data structures.
-- **[Libft](https://github.com/dilanurkaymak/libft)** – Writing standard `libc` functions from scratch in C.
-- **[Get_Next_Line](https://github.com/dilanurkaymak/get_next_line)** – File reading and memory management application.
----
-## Contact
-- Email: **dilanurnkaymak@gmail.com**  
-- LinkedIn: [linkedin.com/in/dilanurnigarkaymak](https://linkedin.com/in/dilanurnigarkaymak)
+[LinkedIn](https://www.linkedin.com/in/dilanurnigarkaymak/) · [Hackathon recap](https://tr.linkedin.com/posts/dilanurnigarkaymak_monad-monadblitz-hackathon-activity-7518324468444790784-zo7F)
