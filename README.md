@@ -1,28 +1,14 @@
-![Dilanur Nigar Kaymak · Marmara University, CEIT · 42 Istanbul](assets/banner.png)
+I'm Dilanur Nigar Kaymak. I study Computer Education and Instructional Technology at [Marmara University](https://www.marmara.edu.tr/en) and software engineering at [42 Istanbul](https://42istanbul.com.tr/).
 
-## Selected projects
+**[Our team placed third out of 46 teams at Monad Blitz Istanbul](https://tr.linkedin.com/posts/dilanurnigarkaymak_monad-monadblitz-hackathon-activity-7518324468444790784-zo7F)**
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/kaahndemir/inscribi-director"><img src="assets/director.png" width="100%" alt="A scene from the live Inscribi Director demo"></a>
-<h3><a href="https://github.com/kaahndemir/inscribi-director">Inscribi Director</a></h3>
-<p><strong>3rd of 46 teams · Monad Blitz Istanbul</strong></p>
-<p>Viewers vote on Monad to steer a live AI video. I proposed the video concept and selected the memes and visuals.</p>
-</td>
-<td width="50%" valign="top">
-<a href="assets/laundry.png"><img src="assets/laundry.png" width="100%" alt="Student and staff views in the dorm laundry scheduler"></a>
-<h3>Dorm Laundry Scheduler</h3>
-<p><strong>2,285 bookings in under two months</strong></p>
-<p>I built a web app for students to book shared laundry machines and for staff to manage reservations and maintenance.</p>
-</td>
-</tr>
-</table>
+- At T3 Foundation, I used Python, OpenCV and YOLO for image processing and object detection.
+- I joined the 42 Istanbul Common Core in August 2026. My projects include a sorting algorithm in C, a maze generator and a Linux server setup.
+- In September 2026, I proposed the video concept and selected the visuals for [Inscribi Director](https://github.com/kaahndemir/inscribi-director), a live AI video that viewers steer by voting on Monad.
+- I built a laundry scheduler for student housing. Students and staff at one dorm made **2,285 reservations** in under two months.
 
-## Languages & tools
+#### Core Stack
 
-<img src="assets/stack.png" width="510" alt="C, Python, JavaScript, HTML, CSS, OpenCV, Supabase, Git and Linux">
+`C` `Python` `JavaScript` `Linux` `OpenCV` `Supabase`
 
-**Computer vision** · Image processing and object detection with Python, OpenCV and YOLO at T3 Foundation.
-
-[LinkedIn](https://www.linkedin.com/in/dilanurnigarkaymak/) · [Hackathon recap](https://tr.linkedin.com/posts/dilanurnigarkaymak_monad-monadblitz-hackathon-activity-7518324468444790784-zo7F)
+[LinkedIn](https://www.linkedin.com/in/dilanurnigarkaymak/)
